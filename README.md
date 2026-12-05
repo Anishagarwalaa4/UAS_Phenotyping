@@ -107,7 +107,6 @@ The code ran on SDSC Expanse in a conda environment named `claymodel` with Pytho
 
 1. Create the environment from `environment.yml`.
 2. Clone the Clay model repository into claymodel/, check out commit f14e698f3c237cabf8d28dec669a362d66625381, and install it with pip install --no-deps -e .. The --no-deps flag keeps pip from replacing the pinned PyTorch build.
-3. Install `scikit-multilearn` with `pip install --no-deps scikit-multilearn`.
 4. Download the Clay v1.5 checkpoint (`clay-v1.5.ckpt`) and set `CLAY_CKPT_PATH` in `Model.py`.
 5. Download Agriculture-Vision 2021 and set `data_dir` in `Tile.py`.
 
