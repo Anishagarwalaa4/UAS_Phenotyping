@@ -99,14 +99,14 @@ data/
 
 ## Pretrained weights
 
-The trained early and late fusion models and their threshold files are on Hugging Face: TODO add link. The threshold files are required to reproduce the F1 scores above.
+The trained early and late fusion models and their threshold files are on Hugging Face: (https://huggingface.co/AnishAgarwalaa4/UAS_Phenotyper-clay/tree/main). The threshold files are required to reproduce the F1 scores above.
 
 ## Setup
 
 The code ran on SDSC Expanse in a conda environment named `claymodel` with Python 3.11, PyTorch 2.4.0 and torchvision 0.19.0 (CUDA 12.1).
 
-1. Create the environment from `environment.yml` (TODO: export it with `conda env export --no-builds > environment.yml`).
-2. Clone the [Clay model repository](https://github.com/Clay-foundation/model) and install it with `pip install --no-deps -e .` (TODO: add the Clay commit used). The `--no-deps` flag keeps pip from replacing the pinned PyTorch build.
+1. Create the environment from `environment.yml`.
+2. Clone the Clay model repository into claymodel/, check out commit f14e698f3c237cabf8d28dec669a362d66625381, and install it with pip install --no-deps -e .. The --no-deps flag keeps pip from replacing the pinned PyTorch build.
 3. Install `scikit-multilearn` with `pip install --no-deps scikit-multilearn`.
 4. Download the Clay v1.5 checkpoint (`clay-v1.5.ckpt`) and set `CLAY_CKPT_PATH` in `Model.py`.
 5. Download Agriculture-Vision 2021 and set `data_dir` in `Tile.py`.
@@ -133,4 +133,6 @@ This project builds on:
 
 ## License
 
-TODO: add a license before making the repository public.
+The code in this repository is released under the MIT License. See LICENSE.
+
+The Agriculture-Vision dataset and the Clay model and weights are not part of this repository and remain under their own terms of use and licenses.
