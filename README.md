@@ -112,7 +112,7 @@ The code ran on SDSC Expanse in a conda environment named `claymodel` with Pytho
 
 ## Running
 
-Training takes the fusion mode (`early` or `late`) as its only argument. On Expanse, submit it from `src/`:
+Training takes the fusion mode (`early` or `late`) as its only argument:
 
 ```
 sbatch train.sh early
