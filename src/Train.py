@@ -6,8 +6,9 @@ import numpy as np
 from skmultilearn.model_selection import iterative_train_test_split
 from Tile import get_dataloaders, LABEL_TO_IDX
 from Model import NUM_CLASSES, EarlyFusionModel, LateFusionModel, freeze_encoder, unfreeze_encoder
-os.makedirs(MODEL_DIR, exist_ok=True)
 import sys
+
+os.makedirs(MODEL_DIR, exist_ok=True)
 
 sys.stdout.reconfigure(line_buffering=True)
 if len(sys.argv) < 2 or sys.argv[1] not in ["early", "late"]:
