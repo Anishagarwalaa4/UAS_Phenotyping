@@ -1,0 +1,11 @@
+models/
+*.pt
+*.ckpt
+claymodel/
+data/Agriculture-Vision-2021/
+data/logs/output_logs/
+src/*.log
+src/environment.yml
+src/train.sh
+__pycache__/
+.ipynb_checkpoints/
