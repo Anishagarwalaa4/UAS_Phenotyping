@@ -28,6 +28,10 @@ A 512×512 tile becomes a 64×64 grid of 4,096 patch tokens. The classifier scor
 
 **Late fusion.** One Clay encoder takes RGB and a second takes NIR. Their patch tokens are concatenated per patch (2048 dimensions) before a linear head (2048 → 9).
 
+## Pretrained weights
+
+The trained early and late fusion models and their threshold files are on Hugging Face: (https://huggingface.co/AnishAgarwalaa4/UAS_Phenotyper-clay/tree/main). The threshold files are required to reproduce the F1 scores above.
+
 ## Training
 
 Training runs in two phases:
@@ -97,9 +101,6 @@ data/
   logs/          training logs and per-run accuracy CSVs
 ```
 
-## Pretrained weights
-
-The trained early and late fusion models and their threshold files are on Hugging Face: (https://huggingface.co/AnishAgarwalaa4/UAS_Phenotyper-clay/tree/main). The threshold files are required to reproduce the F1 scores above.
 
 ## Setup
 
